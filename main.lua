@@ -1,5 +1,5 @@
 --[[
-WORLD MATH LIBRARY
+WorldMath LIBRARY
 
 - Created by VLADBG_1221 (Roblox)
 - ModuleScript providing extended math utilities
